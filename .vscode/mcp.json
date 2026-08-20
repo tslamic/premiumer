@@ -1,0 +1,16 @@
+{
+	"servers": {
+		"io.github.ChromeDevTools/chrome-devtools-mcp": {
+			"type": "stdio",
+			"command": "npx",
+			"args": [
+				"--registry",
+				"https://registry.npmjs.org",
+				"chrome-devtools-mcp@1.7.0"
+			],
+			"gallery": "https://api.mcp.github.com",
+			"version": "1.7.0"
+		}
+	},
+	"inputs": []
+}
