@@ -9,8 +9,7 @@
 				"chrome-devtools-mcp@1.7.0"
 			],
 			"gallery": "https://api.mcp.github.com",
-			"version": "1.7.0"
-		},
+			"version": "1.7.
 		"microsoft/markitdown": {
 			"type": "stdio",
 			"command": "uvx",
@@ -25,10 +24,10 @@
 			"url": "https://mcp.apify.com/",
 			"headers": {
 				"Authorization": "${input:Authorization}"
-			},
-			"gallery": "https://api.mcp.github.com",
+
+			"gallery" : "https://api.mcp.github.com",
 			"version": "0.15.1"
-		},
+
 		"io.github.github/github-mcp-server": {
 			"type": "stdio",
 			"command": "docker",
