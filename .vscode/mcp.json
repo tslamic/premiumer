@@ -143,6 +143,3 @@
 			"type": "promptString",
 			"description": "Personal access token for Supabase API",
 			"password": true
-		}
-	]
-}
