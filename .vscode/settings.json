@@ -1,0 +1,14 @@
+{
+    "workbench.editor.centeredLayoutFixedWidth": true,
+    "workbench.editor.closeOnFileDelete": true,
+    "chat.mcp.serverSampling": {
+        "premiumer/.vscode/mcp.json: io.github.github/github-mcp-server": {
+            "allowedModels": [
+                "copilotcli/auto",
+                "copilot/auto",
+                "agent-host-copilotcli:auto"
+            ]
+        }
+    },
+    "workbench.editor.preventPinnedEditorClose": "keyboard"
+}
